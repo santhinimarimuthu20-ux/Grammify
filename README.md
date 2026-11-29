@@ -77,7 +77,7 @@ requests
 
 ## Author
 
-Add your name here.
+Grammify Author-Santhini.
 
 ## Screenshots
 
